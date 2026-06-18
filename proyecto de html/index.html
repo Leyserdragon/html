@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nevera Inteligente 🍏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Nevera Inteligente 🛒</h1>
+        <p>Evita el desperdicio de comida y gestiona tus alimentos.</p>
+    </header>
+
+    <main class="container">
+        <section class="card form-section">
+            <h2>Agregar Alimento</h2>
+            <form id="food-form">
+                <div class="form-group">
+                    <label for="food-name">Nombre del alimento:</label>
+                    <input type="text" id="food-name" placeholder="Ej. Leche, Tomates" required>
+                </div>
+                <div class="form-group">
+                    <label for="expiry-date">Fecha de vencimiento:</label>
+                    <input type="date" id="expiry-date" required>
+                </div>
+                <button type="submit" class="btn-primary">Añadir a la Nevera</button>
+            </form>
+        </section>
+
+        <section class="card list-section">
+            <h2>Mi Nevera</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Alimento</th>
+                            <th>Vencimiento</th>
+                            <th>Estado</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="food-list">
+                    </tbody>
+                </table>
+            </div>
+            <button id="btn-recipes" class="btn-secondary">💡 Sugerir Recetas</button>
+        </section>
+
+        <section id="recipes-section" class="card recipes-section hidden">
+            <h2>Recetas Sugeridas</h2>
+            <p>Basado en los ingredientes que tienes actuales:</p>
+            <div id="recipes-container" class="recipes-grid">
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
